@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Local environment/config
+.env
+
+# Local database
+*.db
+test.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+
+# OS files
+Thumbs.db
+Desktop.ini
